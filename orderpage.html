@@ -1,0 +1,64 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+<title>Coffee Cafe Order</title>
+<meta charset="utf-8">
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+	<header>
+		<h1>Coffee Cafe</h1>
+		
+		<nav>
+			<ul>
+				<li><a href="index.html">Home</a></li>
+				<li><a href="aboutus.html">About Us</a></li>
+				<li><a href="drinkmenu.html">Drink Menu</a></li>
+				<li><a href="dessertmenu.html">Dessert Menu</a></li>
+				<li><a href="specials.html">Specials</a></li>
+				<li><a href="orderpage.html">Order</a></li>
+				<li><a href="contactinfo.html">Contact</a></li>
+			</ul>
+		</nav>
+	</header>
+	
+	<h2>Order</h2>
+
+	<main>
+		<form action="/submit-form" method="POST">
+		<label for="name">Name:</label>
+		<input type="text" name="name" id="name"><br><br>
+	
+		<label for="email">Email:</label>
+		<input type="text" name="email" id="email"><br><br>
+	
+		<label for="orderitems">Order:</label>
+		<select size="1" name="orderitems" id="orderitems">
+			<option>Order Items</option>
+			<option value="Coffee">Coffee</option>
+			<option value="Hot Chocolate">Hot Chocolate</option>
+			<option value="Donut">Donut</option>
+			<option value="Muffin">Muffin</option>
+		</select><br><br>
+	
+		<label for="payment">Payment:</label><br>
+		<select size="1" name="payment" id="payment">
+			<option>Select Payment Method</option>
+			<option value="Credit Card">Credit Card</option>
+			<option value="Debit Card">Debit Card</option>
+			<option value="Other">Other</option>
+		</select><br><br>
+		
+		<label for="comments">Comments:</label><br>
+		<textarea name="comments" id="comments" cols="40" rows="2"> Enter your comments here</textarea><br><br>
+		
+		<button type="submit">Submit</button>
+		</form>
+	</main>
+</body>
+
+<footer> 
+	<p>Created by Katelyn Gardner. Contact me at: <a href="mailto:klgardner7@hawkmail.hfcc.edu">klgardner7@hawkmail.hfcc.edu</a></p>
+</footer>
+</html>
