@@ -1,14 +1,25 @@
 header {
 	background-color: #4B2E2B;
-	font-weight: bold;
-	color: #FFF8F0;
-	text-align: center;
 	display: flex;
 	justify-content: space-between;
 	align-items: center;
-	list-style: none;
 	padding: 1rem 2rem;
 }
+h1 {
+	text-align: center;
+	font-weight: bold;
+}
+
+.navbar ul {
+	list-style-type: none;
+	padding: 0px;
+	margin: 0px;
+	overflow: hidden;
+}
+
+.navbar li {
+	float: left;
+	
 
 h2 {
 	font-weight: bold;
@@ -20,6 +31,8 @@ body {
 	background-color: #FFF8F0;
 	font-family: Arial, sans-serif;
 	color: #4B2E2B;
+	margin: 0px;
+	padding: 0px;
 }
 
 main {
@@ -28,7 +41,15 @@ main {
 	border-radius: 8px;
 }
 
-a:hover {
-  color: #04AA6D;
+.navbar a{
+	color: #FFF8F0;
+	text-decoration: none;
+	padding: 15px;
+	display: block;
+	text-align: center;
+}
+
+.navbar a:hover {
+	color: #4B2E2B;
 }
 
