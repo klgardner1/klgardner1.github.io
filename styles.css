@@ -49,3 +49,7 @@ main {
 	color: #8C5A3C;
 }
 
+table tr:nth-child(even){
+	background-color: #8C5A3C;
+}
+	
