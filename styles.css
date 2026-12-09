@@ -12,7 +12,8 @@ header {
 
 h2 {
 	font-weight: bold;
-	color; #8C5A3C;
+	color: #8C5A3C;
+	text-align: center;
 }
 
 body {
