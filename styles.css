@@ -6,9 +6,18 @@ h1 {
 
 .navbar ul {
 	list-style-type: none;
+	background-color: #4B2E2B;
 	padding: 0px;
 	margin: 0px;
 	overflow: hidden;
+}
+
+.navbar a{
+	color: #FFF8F0;
+	text-decoration: none;
+	padding: 15px;
+	display: block;
+	text-align: center;
 	background-color: #4B2E2B;
 }
 
@@ -27,22 +36,12 @@ body {
 	background-color: #FFF8F0;
 	font-family: Arial, sans-serif;
 	color: #4B2E2B;
-	margin: 0px;
-	padding: 0px;
 }
 
 main {
 	background-color: #C08552;
 	padding: 20px;
 	border-radius: 8px;
-}
-
-.navbar a{
-	color: #FFF8F0;
-	text-decoration: none;
-	padding: 15px;
-	display: block;
-	text-align: center;
 }
 
 .navbar a:hover {
